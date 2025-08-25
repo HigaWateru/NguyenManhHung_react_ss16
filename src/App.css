@@ -1,0 +1,27 @@
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: black;
+}
+button {
+  background-color: #1976d2;
+  font-size: 13px;
+  outline: none;
+}
+button:focus {
+  outline: none;
+}
+input {
+  outline: none;
+  background-color: white;
+  color: black;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid silver;
+}
+
